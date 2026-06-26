@@ -28,7 +28,7 @@ flowchart TD
     G --> diagram[architecture_diagram.png]
     G --> screenshot[demo_screenshot.png]
     H --> index[index.html]
-    H --> style[style.css]
+    H --> style["style.css"]
     H --> script[script.js]
     I --> report[report.html]
     I --> figures[figures]
