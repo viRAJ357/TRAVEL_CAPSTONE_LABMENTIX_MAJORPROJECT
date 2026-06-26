@@ -1,4 +1,4 @@
-# MAJOR PROJECTLABMENTIX – Travel Capstone
+# MAJOR PROJECT LABMENTIX – Travel Capstone
 
 ![Project Logo](assets/logo_placeholder_1781955250463.png)
 
