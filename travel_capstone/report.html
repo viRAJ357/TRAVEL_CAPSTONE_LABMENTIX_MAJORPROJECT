@@ -1,47 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><title>Travel Capstone EDA Report</title></head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Capstone EDA Report</title>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f4f7f6; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 1000px; margin: 40px auto; padding: 30px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-radius: 12px; }
+        h1 { text-align: center; color: #2c3e50; }
+        h2 { color: #34495e; border-bottom: 2px solid #ecf0f1; padding-bottom: 10px; margin-top: 40px; }
+        .img-container { text-align: center; margin-top: 20px; }
+        img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        pre { background: #ecf0f1; padding: 15px; border-radius: 6px; overflow-x: auto; }
+    </style>
+</head>
 <body>
-<h1>Travel Capstone Exploratory Data Analysis</h1>
-<h2>Summary Statistics</h2>
-<pre>{'destination': {'25%': nan,
-                 '50%': nan,
-                 '75%': nan,
-                 'count': 5,
-                 'freq': 1,
-                 'max': nan,
-                 'mean': nan,
-                 'min': nan,
-                 'std': nan,
-                 'top': 'Paris',
-                 'unique': 5},
- 'price': {'25%': 1100.0,
-           '50%': 1200.0,
-           '75%': 1300.0,
-           'count': 5.0,
-           'freq': nan,
-           'max': 1500.0,
-           'mean': 1210.0,
-           'min': 950.0,
-           'std': 207.3644135332772,
-           'top': nan,
-           'unique': nan},
- 'rating': {'25%': 4.4,
-            '50%': 4.5,
-            '75%': 4.6,
-            'count': 5.0,
-            'freq': nan,
-            'max': 4.8,
-            'mean': 4.5,
-            'min': 4.2,
-            'std': 0.22360679774997877,
-            'top': nan,
-            'unique': nan}}</pre>
-<h2>Missing Data (%)</h2>
-<pre>{'Missing%': {}}</pre>
-<h2>Visualizations</h2>
-<img src="figures/correlation_heatmap.png" alt="Correlation Heatmap" style="max-width:800px;">
-<img src="figures/price_distribution.png" alt="Price Distribution" style="max-width:800px;">
-<img src="figures/top_destinations.png" alt="Top Destinations" style="max-width:800px;">
+    <div class="container">
+        <h1>Travel Capstone Exploratory Data Analysis</h1>
+        
+        <h2>Summary Statistics (Flights)</h2>
+        <pre>{'distance': {'25%': 401.66,
+              '50%': 562.14,
+              '75%': 676.53,
+              'count': 271888.0,
+              'max': 937.77,
+              'mean': 546.955535441064,
+              'min': 168.22,
+              'std': 208.85128812269343},
+ 'price': {'25%': 672.66,
+           '50%': 904.0,
+           '75%': 1222.24,
+           'count': 271888.0,
+           'max': 1754.17,
+           'mean': 957.3750299387984,
+           'min': 301.51,
+           'std': 362.31188995654736},
+ 'time': {'25%': 1.04,
+          '50%': 1.46,
+          '75%': 1.76,
+          'count': 271888.0,
+          'max': 2.44,
+          'mean': 1.4211474577767316,
+          'min': 0.44,
+          'std': 0.5425405318009996},
+ 'travelCode': {'25%': 33985.75,
+                '50%': 67971.5,
+                '75%': 101957.25,
+                'count': 271888.0,
+                'max': 135943.0,
+                'mean': 67971.5,
+                'min': 0.0,
+                'std': 39243.72466527823},
+ 'userCode': {'25%': 326.0,
+              '50%': 659.0,
+              '75%': 1011.0,
+              'count': 271888.0,
+              'max': 1339.0,
+              'mean': 667.5054949096686,
+              'min': 0.0,
+              'std': 389.5231272202139}}</pre>
+        
+        <h2>Missing Data (%)</h2>
+        <pre>{'Missing%': {}}</pre>
+        
+        <h2>Data Visualizations</h2>
+        <div class="img-container">
+            <img src="figures/price_distribution.png" alt="Price Distribution">
+            <img src="figures/flight_type_boxplot.png" alt="Flight Type vs Price">
+            <img src="figures/top_destinations.png" alt="Top Destinations">
+        </div>
+    </div>
 </body>
 </html>

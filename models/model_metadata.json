@@ -1,0 +1,20 @@
+{
+  "model_name": "RandomForest",
+  "model_path": "C:\\Users\\nikhi\\OneDrive\\Desktop\\MAJOR PROJECTLABMENTIX\\voyage_analytics\\..\\models\\RandomForest_20260629_102045.pkl",
+  "timestamp": "20260629_102045",
+  "metrics": {
+    "rmse": 113.3033,
+    "mae": 58.4544,
+    "r2": 0.9025
+  },
+  "features": [
+    "time",
+    "distance",
+    "flightType_enc",
+    "agency_enc",
+    "month",
+    "dayofweek",
+    "age",
+    "gender_enc"
+  ]
+}

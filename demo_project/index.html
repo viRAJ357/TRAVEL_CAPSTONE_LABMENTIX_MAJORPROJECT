@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Demo Project – Travel Capstone</title>
+  <title>Travel Capstone – Data Science Demo</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- Navigation Bar -->
   <header class="navbar">
-    <h1>Travel Capstone Demo</h1>
+    <h1>Travel Capstone</h1>
     <nav>
       <a href="#home">Home</a>
-      <a href="#report">Report</a>
+      <a href="#report">EDA Report</a>
       <a href="#figures">Visualizations</a>
-      <a href="#about">About</a>
+      <a href="#ml">Machine Learning</a>
     </nav>
     <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
   </header>
@@ -22,41 +22,50 @@
   <!-- Home Section -->
   <section id="home" class="section">
     <div class="card">
-      <img src="../assets/logo_placeholder_1781955250463.png" alt="Project Logo" class="logo" />
-      <h2>Welcome</h2>
-      <p>This demo showcases an interactive UI for the Travel Capstone analysis.</p>
+      <h2>Welcome to the Labmentix Capstone</h2>
+      <p>This premium, highly scalable demo showcases an end-to-end data analysis pipeline for the Travel dataset, featuring dynamic flight and hotel data analysis, as well as machine learning insights.</p>
     </div>
   </section>
 
   <!-- Report Section -->
   <section id="report" class="section">
-    <h2>Analysis Report</h2>
+    <h2>Exploratory Data Analysis</h2>
     <div class="iframe-container">
-      <iframe src="http://localhost:8000/travel_capstone/report.html" title="Travel Capstone Report"></iframe>
+      <iframe src="/travel_capstone/report.html" title="Travel Capstone Report"></iframe>
     </div>
   </section>
 
   <!-- Visualizations Section -->
   <section id="figures" class="section">
-    <h2>Visualizations</h2>
+    <h2>Data Visualizations</h2>
     <div class="grid">
-      <figure class="thumb" data-src="../travel_capstone/figures/correlation_heatmap.png" data-caption="Correlation Heatmap">
-        <img src="../travel_capstone/figures/correlation_heatmap.png" alt="Correlation Heatmap" />
+      <figure class="thumb" data-src="/travel_capstone/figures/price_distribution.png" data-caption="Price Distribution">
+        <img src="/travel_capstone/figures/price_distribution.png" alt="Price Distribution" />
+        <figcaption>Flight Price Distribution</figcaption>
       </figure>
-      <figure class="thumb" data-src="../travel_capstone/figures/price_distribution.png" data-caption="Price Distribution">
-        <img src="../travel_capstone/figures/price_distribution.png" alt="Price Distribution" />
+      <figure class="thumb" data-src="/travel_capstone/figures/flight_type_boxplot.png" data-caption="Flight Type vs Price">
+        <img src="/travel_capstone/figures/flight_type_boxplot.png" alt="Flight Type vs Price" />
+        <figcaption>Flight Type vs Price</figcaption>
       </figure>
-      <figure class="thumb" data-src="../travel_capstone/figures/top_destinations.png" data-caption="Top Destinations">
-        <img src="../travel_capstone/figures/top_destinations.png" alt="Top Destinations" />
+      <figure class="thumb" data-src="/travel_capstone/figures/top_destinations.png" data-caption="Top Destinations">
+        <img src="/travel_capstone/figures/top_destinations.png" alt="Top Destinations" />
+        <figcaption>Top Hotel Destinations</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <h2>About This Demo</h2>
-    <p>Built with sleek glass‑morphism, responsive layout, dark‑mode toggle, and a lightbox for images.</p>
+  <!-- ML Section -->
+  <section id="ml" class="section">
+    <div class="card">
+      <h2>Machine Learning Models</h2>
+      <p>Predictive modeling has been developed to estimate flight prices using random forests. You can view the full source code and model evaluation in the Jupyter Notebooks included in the repository.</p>
+      <a href="/travel_capstone/Travel_Capstone_ML.ipynb" download style="display:inline-block; margin-top:20px; padding: 10px 20px; background:var(--primary-color); color:white; text-decoration:none; border-radius:8px;">Download ML Notebook</a>
+    </div>
   </section>
+
+  <footer>
+    <p>&copy; 2026 Labmentix Travel Capstone Project. Built with beautiful aesthetics and scalable code.</p>
+  </footer>
 
   <!-- Lightbox Modal -->
   <div id="lightbox" class="lightbox hidden">
