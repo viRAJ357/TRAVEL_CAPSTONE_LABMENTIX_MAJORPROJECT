@@ -37,8 +37,8 @@ MAJOR PROJECTLABMENTIX is a comprehensive playground that demonstrates data anal
 - **Team**: 
   - *Project Lead*: Nikhil (architecture, documentation)
   - *Data Engineer*: Avinash (analysis script, data handling)
-  - *Front‑End Developer*: (demo UI, CSS design)
-  - *Tester*: (QA, feedback cycles)
+  - *Front‑End Developer*: Nikhil (demo UI, CSS design)
+  - *Tester*: Avinash (QA, feedback cycles)
 - **Tools & Technologies**:
   - Python 3.12, pandas, seaborn, plotly, jinja2
   - HTML/CSS/JS, vanilla CSS with glass‑morphism, responsive grid
